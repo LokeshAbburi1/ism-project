@@ -1,0 +1,7 @@
+numpy==2.4.6
+torch==2.6.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+uproot==5.7.8
+awkward==2.15.1
+certifi==2026.11.20
